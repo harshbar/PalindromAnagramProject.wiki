@@ -4,7 +4,7 @@ Assignment / Task: Palindrome Anagram Project
 08.05.2021
 ----------
 
-Your Name : Harshbardhan. (Linkedin)
+Your Name : Harshbardhan. (Linkedin: https://www.linkedin.com/in/harshbardhan-bharadwaj-08b68171/)
 
 Company from where task came: Virtusa
 
@@ -69,7 +69,7 @@ Same rule applied for the numeric.
 
 Issues screenshot: 
 Image 1:
-
+![Issue1](file:///Users/harshbardahn/Desktop/Screenshot-1.png)
 
 Image 2: 
 
