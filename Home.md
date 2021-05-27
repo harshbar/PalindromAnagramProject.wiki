@@ -6,9 +6,9 @@ Assignment / Task: Palindrome Anagram Project
 
 Your Name : Harshbardhan. (Linkedin: https://www.linkedin.com/in/harshbardhan-bharadwaj-08b68171/)
 
-Company from where task came: Virtusa
+Company from where task came: 
 
-Company website: https://www.virtusa.com/ 
+Company website: https:
 
 Address: Sarjapura, Bangalore, India.
 
